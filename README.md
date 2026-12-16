@@ -1,3 +1,19 @@
+<p align="center">
+  <img src="docs/brand/coineasy-logo-oct.svg" alt="CoinEasy" width="280">
+</p>
+
+# CoinEasy GIPHY statistics · 코인이지 GIPHY 통계
+
+**한국어** · **English**
+
+코인이지 사이트용 공개 GIPHY 조회수를 수집합니다. AI나 GIPHY 자격 증명은 쓰지 않습니다.
+
+Collects public GIPHY view counts for the CoinEasy site, without AI or GIPHY credentials.
+
+[웹사이트](https://www.coineasy.xyz/) · [인사이트](https://insights.coineasy.xyz/) · [배우기](https://learn.coineasy.xyz/) · [X](https://x.com/Coiniseasy) · [텔레그램](https://t.me/coiniseasy) · [YouTube](https://www.youtube.com/@CoinEasy)
+
+---
+
 # CoinEasy GIPHY statistics
 
 Collects the public GIF Views display from https://giphy.com/coineasy without AI, browser sessions, or GIPHY credentials. Only public aggregate statistics and collector code are published here.
